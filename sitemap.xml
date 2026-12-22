@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://micromore.com.br/</loc>
+       <lastmod>2026-12-22T12:29:49+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://micromore.com.br/index</loc>
+       <lastmod>2026-12-22T12:29:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://micromore.com.br/games</loc>
+       <lastmod>2026-12-22T12:29:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://micromore.com.br/apps</loc>
+       <lastmod>2026-12-22T12:29:47+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://micromore.com.br/sobre</loc>
+       <lastmod>2026-12-22T12:29:49+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://micromore.com.br/contato</loc>
+       <lastmod>2026-12-22T12:29:47+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://micromore.com.br/privacidade</loc>
+       <lastmod>2026-12-22T12:29:47+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
